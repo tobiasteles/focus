@@ -1,0 +1,84 @@
+@import "tailwindcss";
+@import "@fontsource-variable/instrument-sans";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Paleta "Foco": superfícies frias e calmas, verde-musgo como cor de ação,
+   âmbar para o que pede atenção (nunca vermelho: atraso não é erro). */
+:root {
+  --background: #f2f5f4;
+  --surface: #ffffff;
+  --foreground: #17221f;
+  --muted: #e8eeec;
+  --muted-foreground: #55655f;
+  --border: #d5dedb;
+  --primary: #2c5f55;
+  --primary-foreground: #ffffff;
+  --attention: #a86a12;
+  --attention-soft: #f6ead3;
+  --ring: #2c5f55;
+  --danger: #a33a2f;
+}
+
+.dark {
+  --background: #0f1715;
+  --surface: #16211e;
+  --foreground: #e8efec;
+  --muted: #1d2a27;
+  --muted-foreground: #9bb0a9;
+  --border: #2a3a36;
+  --primary: #72c4b2;
+  --primary-foreground: #0f1715;
+  --attention: #e3b062;
+  --attention-soft: #2f2616;
+  --ring: #72c4b2;
+  --danger: #ef8a7d;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-attention: var(--attention);
+  --color-attention-soft: var(--attention-soft);
+  --color-ring: var(--ring);
+  --color-danger: var(--danger);
+  --font-sans: "Instrument Sans Variable", ui-sans-serif, system-ui, sans-serif;
+  /* Raios por hierarquia: controles pequenos, superfícies maiores. */
+  --radius-control: 0.625rem;
+  --radius-surface: 1.25rem;
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+    -webkit-tap-highlight-color: transparent;
+  }
+  html.dark {
+    color-scheme: dark;
+  }
+  body {
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

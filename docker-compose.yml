@@ -1,0 +1,20 @@
+services:
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: focus
+      POSTGRES_PASSWORD: focus
+      POSTGRES_DB: focus
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - focus_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U focus"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  focus_pgdata:
