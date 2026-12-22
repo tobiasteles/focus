@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { AppNav } from "@/components/app-nav";
 import { Logo } from "@/components/logo";
 import { SignOutButton } from "@/components/sign-out-button";
 import { ThemeToggle } from "@/components/theme-toggle";
@@ -15,7 +16,8 @@ export default async function AppLayout({ children }: { children: ReactNode }) {
           <SignOutButton />
         </div>
       </header>
-      <main className="flex-1 pb-12">{children}</main>
+      <main className="flex-1 pb-28">{children}</main>
+      <AppNav />
     </div>
   );
 }

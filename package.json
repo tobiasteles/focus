@@ -48,5 +48,10 @@
     "tsx": "^4.23.16",
     "typescript": "^7.1.2",
     "vitest": "^5.1.2"
+  },
+  "overrides": {
+    "@tailwindcss/node": {
+      "magic-string": "0.30.21"
+    }
   }
 }

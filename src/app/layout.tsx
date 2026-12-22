@@ -17,6 +17,7 @@ export const viewport: Viewport = {
   ],
   width: "device-width",
   initialScale: 1,
+  viewportFit: "cover",
 };
 
 // Aplica o tema salvo antes da primeira pintura, evitando o "flash" claro.

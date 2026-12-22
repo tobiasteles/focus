@@ -18,6 +18,12 @@
   --attention-soft: #f6ead3;
   --ring: #2c5f55;
   --danger: #a33a2f;
+  --area-musgo: #2c5f55;
+  --area-ambar: #b57a1c;
+  --area-lago: #2f6f9a;
+  --area-rosa: #b24a73;
+  --area-violeta: #6f55b0;
+  --area-pedra: #6d7773;
 }
 
 .dark {
@@ -33,6 +39,12 @@
   --attention-soft: #2f2616;
   --ring: #72c4b2;
   --danger: #ef8a7d;
+  --area-musgo: #72c4b2;
+  --area-ambar: #e3b062;
+  --area-lago: #78b4dc;
+  --area-rosa: #e48fb0;
+  --area-violeta: #a99be0;
+  --area-pedra: #a3afab;
 }
 
 @theme inline {
@@ -48,6 +60,12 @@
   --color-attention-soft: var(--attention-soft);
   --color-ring: var(--ring);
   --color-danger: var(--danger);
+  --color-area-musgo: var(--area-musgo);
+  --color-area-ambar: var(--area-ambar);
+  --color-area-lago: var(--area-lago);
+  --color-area-rosa: var(--area-rosa);
+  --color-area-violeta: var(--area-violeta);
+  --color-area-pedra: var(--area-pedra);
   --font-sans: "Instrument Sans Variable", ui-sans-serif, system-ui, sans-serif;
   /* Raios por hierarquia: controles pequenos, superfícies maiores. */
   --radius-control: 0.625rem;
