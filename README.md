@@ -8,7 +8,7 @@ Roadmap em [`docs/roadmap.md`](docs/roadmap.md), decisões em [`docs/adr`](docs/
 
 ## Requisitos
 
-Node 22+, Docker (para o PostgreSQL local) e Git.
+Node 22.12+ (recomendado: a 22 mais recente), Docker (para o PostgreSQL local) e Git.
 
 ## Rodando localmente
 
